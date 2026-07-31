@@ -1,7 +1,9 @@
 6502-WOZMON
 ===========
 
-Wozmon ROM for the [A.C. Wright 6502 project](https://github.com/acwright/6502).
+Wozmon ROM for the [A.C. Wright 6502](https://github.com/acwright/6502-ACE) family of computer systems.
+
+This builds Wozmon as a standalone 32KB ROM. The [BIOS](https://github.com/acwright/6502-BIOS) also carries a copy at `$FF00`, reachable with `G FF00` from the Monitor or `SYS $FF00` from BASIC — this repository is for running it on its own, with no BIOS underneath.
 
 ## Prerequisites
 
@@ -36,8 +38,8 @@ make
 ```
 
 This generates:
-- `WOZMON.bin` - 32KB ROM image ($8000-$FFFF)
-- `WOZMON.lst` - Assembly listing file for debugging
+- `Wozmon.bin` - 32KB ROM image ($8000-$FFFF)
+- `Wozmon.lst` - Assembly listing file for debugging
 
 ## Verification
 
@@ -61,3 +63,14 @@ Remove generated files:
 ```bash
 make clean
 ```
+
+## Related
+
+- [6502-ACE](https://github.com/acwright/6502-ACE) — the hardware, and the index of the whole family
+- [6502-BIOS](https://github.com/acwright/6502-BIOS) — the full firmware, which also carries Wozmon at `$FF00`
+- [6502-NOP](https://github.com/acwright/6502-NOP) — an all-NOP ROM for earlier bring-up
+- [bin2woz](https://github.com/acwright/bin2woz) — converts a binary into a Wozmon serial upload
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
