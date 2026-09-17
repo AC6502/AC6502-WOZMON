@@ -3,7 +3,7 @@
 
 Wozmon ROM for the [AC6502](https://github.com/acwright/6502-ACE) family of computer systems.
 
-This builds Wozmon as a standalone 32KB ROM. The [BIOS](https://github.com/acwright/6502-BIOS) also carries a copy at `$FF00`, reachable with `G FF00` from the Monitor or `SYS $FF00` from BASIC — this repository is for running it on its own, with no BIOS underneath.
+This builds Wozmon as a standalone 32KB ROM. The [BIOS](https://github.com/acwright/6502-BIOS) also carries a copy at `$FF00`, reachable with `SYS 65280` from BASIC (BIOS 1.x also has `G FF00` from its Monitor) — this repository is for running it on its own, with no BIOS underneath.
 
 ## Prerequisites
 
