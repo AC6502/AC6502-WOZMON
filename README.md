@@ -1,9 +1,9 @@
 6502-WOZMON
 ===========
 
-Wozmon ROM for the [AC6502](https://github.com/acwright/6502-ACE) family of computer systems.
+Wozmon ROM for the [AC6502](https://github.com/AC6502/AC6502-ACE) family of computer systems.
 
-This builds Wozmon as a standalone 32KB ROM. The [BIOS](https://github.com/acwright/6502-BIOS) also carries a copy at `$FF00`, reachable with `SYS 65280` from BASIC (BIOS 1.x also has `G FF00` from its Monitor) — this repository is for running it on its own, with no BIOS underneath.
+This builds Wozmon as a standalone 32KB ROM. The [BIOS](https://github.com/AC6502/AC6502-BIOS) also carries a copy at `$FF00`, reachable with `SYS 65280` from BASIC (BIOS 1.x also has `G FF00` from its Monitor) — this repository is for running it on its own, with no BIOS underneath.
 
 ## Prerequisites
 
@@ -66,9 +66,9 @@ make clean
 
 ## Related
 
-- [6502-ACE](https://github.com/acwright/6502-ACE) — the hardware, and the index of the whole family
-- [6502-BIOS](https://github.com/acwright/6502-BIOS) — the full firmware, which also carries Wozmon at `$FF00`
-- [6502-NOP](https://github.com/acwright/6502-NOP) — an all-NOP ROM for earlier bring-up
+- [6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
+- [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the full firmware, which also carries Wozmon at `$FF00`
+- [6502-NOP](https://github.com/AC6502/AC6502-NOP) — an all-NOP ROM for earlier bring-up
 - [bin2woz](https://github.com/acwright/bin2woz) — converts a binary into a Wozmon serial upload
 
 ## License
